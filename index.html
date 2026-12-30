@@ -814,7 +814,21 @@
               footer: 'CANON CP1300'
             }
           },
-
+         {
+            id: 'frame-2x2-green',
+            name: 'Green',
+            badge: 'Green',
+            category: '2x2',
+            src: 'frames/green.png',
+            slots: DIAG_2X2_SLOTS.map(slot => ({ ...slot })),
+            fallbackTheme: {
+              bgStart: '#fdf2f8',
+              bgEnd: '#ede9fe',
+              accent: '#8b5cf6',
+              title: '2×2 DIAGONAL',
+              footer: 'CANON CP1300'
+            }
+          },
           // --- 1x4 (Twin 4x1 Strip) Frames (2 versions: Top & Bottom aligned) ---
           {
             id: 'frame-4x1-science',
@@ -877,28 +891,6 @@
             }
           },
           // --- Teacher Collab Frames (2x2 & 1x4, auto-detected by TEACHER keyword) ---
-          {
-            id: 'frame-2x2-TEACHER-grid',
-            name: '선생님과 함께 2×2 [TEACHER]',
-            badge: '쌤콜라보 2×2',
-            category: '2x2',
-            src: 'frames/2x2_grid.png',
-            teacherMode: true,
-            teacherOverlays: [
-              'frames/teacher/pose_1.png',
-              'frames/teacher/pose_2.png',
-              'frames/teacher/pose_3.png',
-              'frames/teacher/pose_4.png',
-            ],
-            slots: GRID_2X2_SLOTS.map(slot => ({ ...slot })),
-            fallbackTheme: {
-              bgStart: '#fef3c7',
-              bgEnd: '#fce7f3',
-              accent: '#e11d48',
-              title: 'TEACHER 2×2',
-              footer: 'CANON CP1300'
-            }
-          },
          {
             id: 'frame-4x1-TEACHER_principle',
             name: '교장, 교감선생님과 함께',
