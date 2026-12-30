@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>축제 인생 4컷 포토부스 ✨ (Canon SELPHY CP1300)</title>
+  <title>2026 예일어울마당 인생 4컷 포토부스 ✨ (에코사이언스&드림영화반)</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Jua & Noto Sans KR for playful festival vibe -->
@@ -264,7 +264,7 @@
                 프레임 유형 탭을 고르고 디자인을 선택해 주세요! 🎨
               </h2>
               <p class="text-sm text-slate-600 mt-1">
-                <strong>2×2 프레임</strong> 또는 <strong>4×1 쌍둥이 스트립 프레임(좌·우 동일 2장 인쇄)</strong> 중 원하는 탭을 눌러 확인하세요. <code class="px-1.5 py-0.5 rounded bg-slate-100 text-pink-600 font-semibold">frames/</code> 폴더에 등록된 프레임 중 원하는 디자인을 선택하세요.
+                <strong>2×2 프레임</strong> 또는 <strong>4×1 프레임(좌·우 동일 2장 인쇄)</strong> 중 원하는 탭을 눌러 <code class="px-1.5 py-0.5 rounded bg-slate-100 text-pink-600 font-semibold">원하는 프레임을</code> 선택하세요.
               </p>
             </div>
 
@@ -276,7 +276,7 @@
               class="frame-type-tab p-4 rounded-2xl border-2 text-left transition flex items-center justify-between bg-gradient-to-r from-pink-500 to-purple-600 text-white border-pink-500 shadow-md">
               <div>
                 <div class="font-display text-xl">2×2 네컷 프레임</div>
-                <div class="text-xs opacity-90 mt-0.5">100×148mm 인화지에 2×2 격자 4컷 구성</div>
+                <div class="text-xs opacity-90 mt-0.5">친구와 함께하는 큰 사진을 뽑고 싶은 사람에게 추천</div>
               </div>
               <span class="px-3 py-1 rounded-full bg-white/20 text-xs font-extrabold">2×2</span>
             </button>
@@ -284,8 +284,8 @@
             <button id="tab-4x1" type="button" data-frame-tab="4x1"
               class="frame-type-tab p-4 rounded-2xl border-2 text-left transition flex items-center justify-between bg-white text-slate-700 border-slate-200 hover:border-purple-300">
               <div>
-                <div class="font-display text-xl">4×1 쌍둥이 스트립 (2개 동시 인쇄)</div>
-                <div class="text-xs text-slate-500 mt-0.5">4컷 세로 스트립을 좌·우 똑같이 2개 배치</div>
+                <div class="font-display text-xl">4×1 네컷 프레임</div>
+                <div class="text-xs text-slate-500 mt-0.5">반으로 나눠 친구와 우정 사진을 공유하고 싶은 사람에게 추천</div>
               </div>
               <span class="px-3 py-1 rounded-full bg-purple-100 text-purple-700 text-xs font-extrabold">4×1 × 2</span>
             </button>
@@ -862,17 +862,17 @@
             }
           },
           {
-            id: 'frame-4x1-bottom',
-            name: '아래쪽 정렬 1×4 쌍둥이 (×2)',
-            badge: '1×4 하단',
+            id: 'frame-4x1-snow',
+            name: 'snow',
+            badge: 'snow',
             category: '4x1',
-            src: 'frames/4x1_bot.png',
-            slots: TWIN_4X1_BOTTOM_SLOTS.map(slot => ({ ...slot })),
+            src: 'frames/snow.png',
+            slots: TWIN_4X1_SLOTS.map(slot => ({ ...slot })),
             fallbackTheme: {
-              bgStart: '#bae6fd',
-              bgEnd: '#e0f2fe',
-              accent: '#0284c7',
-              title: '1×4 BOTTOM TWIN',
+              bgStart: '#ffe4e6',
+              bgEnd: '#fae8ff',
+              accent: '#db2777',
+              title: '1×4 TOP TWIN',
               footer: 'CANON CP1300'
             }
           },
