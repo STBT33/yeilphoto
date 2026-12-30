@@ -899,7 +899,7 @@
               footer: 'CANON CP1300'
             }
           },
-          {
+         {
             id: 'frame-4x1-TEACHER_principle',
             name: '교장, 교감선생님과 함께',
             badge: '교장, 교감선생님과 함께',
@@ -911,6 +911,28 @@
               'frames/teacher/p_2.png',
               'frames/teacher/p_3.png',
               'frames/teacher/p_4.png',
+            ],
+            slots: TWIN_4X1_SLOTS.map(slot => ({ ...slot })),
+            fallbackTheme: {
+              bgStart: '#e0e7ff',
+              bgEnd: '#fae8ff',
+              accent: '#7c3aed',
+              title: 'TEACHER 1×4',
+              footer: 'CANON CP1300'
+            }
+          },
+          {
+            id: 'frame-4x1-TEACHER_science',
+            name: '과학쌤',
+            badge: '과학쌤',
+            category: '4x1',
+            src: 'frames/st.png',
+            teacherMode: true,
+            teacherOverlays: [
+              'frames/teacher/st_1.png',
+              'frames/teacher/st_2.png',
+              'frames/teacher/st_3.png',
+              'frames/teacher/st_4.png',
             ],
             slots: TWIN_4X1_SLOTS.map(slot => ({ ...slot })),
             fallbackTheme: {
